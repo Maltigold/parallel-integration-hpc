@@ -1,0 +1,4 @@
+implementation,n,median_seconds,result,abs_error
+Python loop,4096000,0.775915,3.141592653589832,3.908e-14
+NumPy vectorised,4096000,0.061242,3.141592653589783,9.770e-15
+Numba JIT (1 core),4096000,0.007651,3.141592653589833,3.997e-14
